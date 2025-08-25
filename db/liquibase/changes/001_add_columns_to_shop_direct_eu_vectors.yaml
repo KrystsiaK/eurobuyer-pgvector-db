@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001_add_columns_to_shop_direct_eu_vectors
+      author: you
+      changes:
+        - addColumn:
+            tableName: shop_direct_eu_vectors
+            columns:
+              - column:
+                  name: file_id
+                  type: TEXT
+              - column:
+                  name: modified_time
+                  type: TIMESTAMPTZ
+              - column:
+                  name: chunk_index
+                  type: INT

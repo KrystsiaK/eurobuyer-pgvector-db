@@ -1,0 +1,3 @@
+databaseChangeLog:
+  - include:
+      file: db/liquibase/changes/001_add_columns_to_shop_direct_eu_vectors.yaml

@@ -1,0 +1,4 @@
+liquibase \
+  --username="$DB_USER" \
+  --password="$DB_PASSWORD" \
+  update
